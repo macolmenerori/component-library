@@ -45,8 +45,8 @@ function Example() {
 - **React version**: [e.g., 19.0.0]
 - **TypeScript version** (if applicable): [e.g., 5.7.3]
 - **Browser** (if applicable): [e.g., Chrome 120, Safari 17]
-- **Node version**: [e.g., 22.0.0]
-- **Package manager**: [e.g., pnpm 10.24.0]
+- **Node version**: [e.g., 26.0.0]
+- **Package manager**: [e.g., pnpm 12.26.0]
 
 ## Additional Context
 

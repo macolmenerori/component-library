@@ -20,14 +20,14 @@ Note: Test command is not yet implemented (placeholder script exists).
 
 ## Technical Constraints
 
-- **Node version**: Must be >=24.0.0 and <25.0.0 (specified in engines)
-- **Package manager**: pnpm 10.24.0
+- **Node version**: Must be >=24.0.0 and <28.0.0 (specified in engines; supports Node 24–27). Development and CI use Node 26 (LTS)
+- **Package manager**: pnpm 12.26.0
 - **Package type**: ESM (type: "module" in package.json)
 - **TypeScript strict mode**: Enabled with strict null checks, noImplicitAny, and noImplicitThis
 
 ## Build System (Vite)
 
-- **Bundler**: Vite 7.x configured for library mode
+- **Bundler**: Vite 8.x configured for library mode
 - **Output formats**: ESM (`.js`) and CommonJS (`.cjs`)
 - **Entry points**: Multiple entry points for tree-shaking support
   - `src/index.ts` - Main entry (all components)
@@ -36,7 +36,7 @@ Note: Test command is not yet implemented (placeholder script exists).
   - `src/components/MarkdownRender/index.ts` - MarkdownRender only
 - **Dev entry**: `src/main.tsx` (for development server only)
 - **External dependencies**: React, React DOM, react-markdown, and remark-gfm are externalized
-- **TypeScript declarations**: Generated automatically via `vite-plugin-dts` to `dist/types/`
+- **TypeScript declarations**: Generated automatically via `unplugin-dts` to `dist/types/`
 - **CSS handling**: CSS modules are extracted to separate files during build. Consumers must import CSS manually to support SSG/SSR environments.
 - **Source maps**: Enabled for debugging
 
